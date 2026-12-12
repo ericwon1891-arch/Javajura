@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:38+09:00",
+  "updated": "2026-12-12T20:36+09:00",
   "club_idx": 36818,
   "games": [
     {
@@ -177,8 +177,8 @@
       "place": "OKB",
       "league": "토요후반기A조 (4부통합)",
       "opponent": "SECRET BEARS",
-      "score": "",
-      "outcome": "",
+      "score": "9:14",
+      "outcome": "패",
       "status": "",
       "url": "https://www.gameone.kr/club/info/schedule/boxscore?club_idx=36818&game_idx=1713529"
     }
